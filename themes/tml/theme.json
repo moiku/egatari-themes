@@ -2,6 +2,7 @@
   "name": "tml",
   "extends": "default",
   "logos": [
-    "logos/cover.png"
+    "logos/nagaokaut.svg",
+    "logos/tml.svg"
   ]
 }

@@ -7,3 +7,5 @@
   --cover-bg: #F6F9F6;
   --logo-h: 150px;
 }
+/* 表紙のロゴは 2 つ：大学（A1 天地方向・和文＋英文）は --logo-h、TML は大学のロゴと同じくらいの幅になる高さ */
+.cover .logos img:nth-child(2){height:92px}
